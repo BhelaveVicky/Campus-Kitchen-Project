@@ -1,0 +1,5 @@
+{
+  "name": "Campus Kitchen - Food Coordination System",
+  "description": "A comprehensive dashboard for managing campus kitchen operations, including student duty assignments, weekly menus, and skip-duty requests.",
+  "requestFramePermissions": []
+}
